@@ -67,3 +67,31 @@ Running the script again also brings it up to date.
 Vendor frames ship an old System WebView (Chromium 74). Add `--webview` to
 upgrade it to Chromium 124; Dearth will need that for YouTube in the music
 box.
+
+## Without FreeKiosk: Dearth as the Home app
+
+On a ROM you control (LineageOS, say), you can skip FreeKiosk and make
+Dearth itself the Home app. Android then starts Dearth on boot and brings
+it back after a crash or an update. There's no lock task and no magic
+corner: a grown-up leaves Dearth through **Settings → Screen & sound →
+Android settings** (behind the PIN).
+
+With the script, add `--no-kiosk` (it does everything above except
+FreeKiosk and its REST API; FreeKiosk must not be installed). The script
+also takes a USB serial from `adb devices` instead of an address:
+
+```bash
+tool/deploy_frame.sh <tablet-ip or USB serial> --no-kiosk
+```
+
+By hand: on the tablet, open Android's **Settings → Apps → Default apps →
+Home app** and pick **Dearth**, or press Home once and choose
+**Dearth → Always**. Over adb:
+
+```bash
+adb shell cmd role add-role-holder android.app.role.HOME app.dearth
+```
+
+Without FreeKiosk's REST API, "At night: Screen off" shows a black screen
+at the lowest brightness instead of turning the panel off, and Dearth
+can't restart the frame.
