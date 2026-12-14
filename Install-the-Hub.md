@@ -17,8 +17,12 @@ openssl rand -hex 32 > dearth_update_token   # lets the Hub ask its updater for 
 docker compose up -d
 ```
 
-Open `http://<hub>:8080`. The Hub serves the web app itself, and phones
-can add it to their home screen. Each display pairs once:
+Open `http://<hub>:8080`. The Hub serves the web app itself, and computers
+and phones can install it as an app of its own: **Settings → Screen & sound
+→ Install Dearth** says how in each browser. Chrome and Edge install only
+from an `https://` address (a reverse proxy or tunnel in front of the Hub,
+see `DEARTH_PUBLIC_URL` in [Hub configuration](Hub-configuration)); Safari
+adds it to the Dock or the Home Screen from any address. Each display pairs once:
 
 1. Choose **Connect to a Hub** and enter the Hub's address.
 2. Name the display and pick its role: kitchen, kid's room, entry or
