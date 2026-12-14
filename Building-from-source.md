@@ -19,6 +19,7 @@ cd apps/dearth_app && flutter run -d chrome    # or -d linux, or an Android devi
 | Web database runtime (sqlite3.wasm, drift worker) | `tool/web_assets.sh` |
 | App icons from the SVG source | `tool/icons/make_icons.sh` |
 | Set up, check or update an Android wall display | `tool/deploy_frame.sh <ip>` (`--check` changes nothing) |
+| Performance of a web build against a release, in a frame-like throttled Chrome (CI runs it on every push; the release waits for it) | `tool/web_perf.sh` (`--base <tag>`, `--base-dir <dir>`, `--new-dir <dir>`) |
 | Performance on a real display, against its baseline (unattended: resets a display joined to a Hub and rejoins it, ends in a report) | `tool/perf_gate.sh <ip>` (`--update-baseline`, `--only <scenario>`, `--soak <min>`, `--no-reset`) |
 
 Every push to `main` runs the gate and the E2E suite and builds every

@@ -32,9 +32,9 @@ It looks every four hours, and **Settings → Updates** shows a newer build
 with an **Install** button (grown-ups only). A frame whose own network ADB
 is open (the JT215M) installs without asking and comes back by itself a
 few seconds later; there you can also choose **Nightly** (during the night
-hours) or **When idle** (while the photo frame or the night clock is up). A display that installs by itself takes only
-releases that passed `tool/perf_gate.sh` on the frame (the gate marks the
-release it measured).
+hours) or **When idle** (while the photo frame or the night clock is up). Every release has passed
+the tests, the end-to-end suite and a web performance check against the
+release before it, so a display that installs by itself takes the newest.
 It never installs while a kitchen timer is counting down. Other devices
 show Android's "install this update?" screen; the first time, Android asks
 you to allow Dearth to install apps.
