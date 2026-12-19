@@ -59,8 +59,8 @@
   from the family's photos), Memory Match, Feed the Monster,
   Counting Garden, Patterns, Odd One Out, Shadow Match, Small to Big,
   Finger Mazes, What Happens Next, Picture Sudoku, Spot the Difference,
-  Letter Sounds, Rhyme Time, I Spy, Letter & Name Tracing (kids trace their own
-  name), Number Tracing, Breathing Buddy, Build-a-Creature (mix body
+  Letter Sounds, Rhyme Time, I Spy, Letter & Name Tracing (every capital and small letter, then kids trace their own
+  name), Number Tracing (up to twenty: ten and some more in ten-frames), Breathing Buddy, Build-a-Creature (mix body
   parts and paints; it dances and says its silly name), Dot-to-Dot
   (join numbers or letters in order and the picture comes alive),
   Big & Little Letters (small letters find their capitals, up to b, d, p and q),
