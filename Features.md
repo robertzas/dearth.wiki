@@ -92,11 +92,13 @@
   moves one, and the bell checks everyone has the same — "Three each! Fair and square!"), Dice Dash (a board game to
   a birthday cake: roll the big die and hop one counted square per dot, with ladders and slides and no one to lose to),
   Block Tower (build a tower to a number, block by counted block; the giraffe climbs it and it comes crashing down),
-  Drum Count (a bear drums and she counts the beats, by ear at the top, or plays them herself) and Peekaboo Pals
-  (friends hide behind a bush: how many are hiding?). The letter, word
+  Drum Count (a bear drums and she counts the beats, by ear at the top, or plays them herself), Peekaboo Pals
+  (friends hide behind a bush: how many are hiding?) and Alphabet Castle (all 26 letters on one screen: she lights a sleeping
+  castle's windows, each saying its letter, sound and picture, later finds the one the voice asks for, and once every window
+  is lit the voice reads the alphabet and the sun comes up). The letter, word
   and number games talk: every line is a clip bundled with the app, so they
   work on a display with no text-to-speech. Every game is on for every kid, the ones that suit their age first, and every game
-  adapts: three wins in a row go up a level, three misses ease off, and
+  adapts: three wins with no miss between them go up a level, three misses in a row ease off, and
   nothing ever says "wrong". Grown-ups set a daily time limit and opening
   hours (a game says goodnight when time is up), cap the volume, switch
   games off, and pin levels. Settings → Toybox also shows each kid's
