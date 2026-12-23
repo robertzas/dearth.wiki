@@ -28,6 +28,8 @@ multi-arch Hub image on GHCR. It then publishes a release
 `v<major>.<minor>.<run>`, a semantic version whose patch is the CI run
 number; bump major or minor in `apps/dearth_app/pubspec.yaml`
 ([workflow](https://github.com/robertzas/dearth/blob/main/.github/workflows/build.yml)).
+A push that changes only documentation (Markdown, `docs/`, `skills/`) runs
+none of this and publishes nothing.
 
 ## Android signing
 
