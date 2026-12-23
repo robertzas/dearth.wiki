@@ -16,7 +16,8 @@ cd apps/dearth_app && flutter run -d chrome    # or -d linux, or an Android devi
 | Regenerate drift code after editing `tables.dart` | `tool/codegen.sh` |
 | Web E2E: Playwright at 4 viewports against a test Hub | `tool/e2e.sh` (`SKIP_BUILD=1` reuses the web build) |
 | Build every target this machine can | `tool/build_all.sh` (`--hub-image` also builds the Docker image) |
-| Web database runtime (sqlite3.wasm, drift worker) | `tool/web_assets.sh` |
+| Web app, as the Hub serves it | `tool/build_web.sh` |
+| What the web app is built with (sqlite3.wasm, drift worker, emoji fonts) | `tool/web_assets.sh` (`build_web.sh` runs it) |
 | App icons from the SVG source | `tool/icons/make_icons.sh` |
 | Set up, check or update an Android wall display | `tool/deploy_frame.sh <ip>` (`--check` changes nothing) |
 | Performance of a web build against a release, in a frame-like throttled Chrome (CI runs it on every push; the release waits for it) | `tool/web_perf.sh` (`--base <tag>`, `--base-dir <dir>`, `--new-dir <dir>`) |
