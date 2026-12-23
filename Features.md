@@ -95,9 +95,11 @@
   Drum Count (a bear drums and she counts the beats, by ear at the top, or plays them herself), Peekaboo Pals
   (friends hide behind a bush: how many are hiding?), Alphabet Castle (all 26 letters on one screen: she lights a sleeping
   castle's windows, each saying its letter, sound and picture, later finds the one the voice asks for, and once every window
-  is lit the voice reads the alphabet and the sun comes up) and Caterpillar Count (a hungry caterpillar eats one to fifty in
+  is lit the voice reads the alphabet and the sun comes up), Caterpillar Count (a hungry caterpillar eats one to fifty in
   order, a tap a number, and grows a segment for each in the color of its ten; later she picks what comes next, fills in
-  missing numbers and counts by tens, and at fifty it turns into a butterfly). The letter, word
+  missing numbers and counts by tens, and at fifty it turns into a butterfly) and Color Mixer (she pours two paints into
+  a bowl and sees what they make — "Red and yellow make orange!" — and each new color paints a missing stripe of a rainbow;
+  later the voice asks for a color, and at the top she guesses before the spoon stirs). The letter, word
   and number games talk: every line is a clip bundled with the app, so they
   work on a display with no text-to-speech. Every game is on for every kid, the ones that suit their age first, and every game
   adapts: three wins with no miss between them go up a level, three misses in a row ease off, and
