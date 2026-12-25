@@ -1,6 +1,6 @@
 # Building from source
 
-You need **Flutter 3.50.1** (Dart 3.14), **Git LFS**, and Node.js 24 LTS with
+You need **Flutter 3.50.3** (Dart 3.14), **Git LFS**, and Node.js 26 LTS with
 Chrome for the end-to-end suite. Docker and the Android SDK are optional.
 
 ```bash
@@ -24,8 +24,9 @@ cd apps/dearth_app && flutter run -d chrome    # or -d linux, or an Android devi
 | Performance on a real display, against its baseline (unattended: resets a display joined to a Hub and rejoins it, ends in a report) | `tool/perf_gate.sh <ip>` (`--update-baseline`, `--only <scenario>`, `--soak <min>`, `--no-reset`) |
 
 Every push to `main` runs the gate and the E2E suite and builds every
-platform: Android, web, Linux, Windows, macOS, iOS, Hub binaries and a
-multi-arch Hub image on GHCR. It then publishes a release
+platform: Android, web, Linux, Windows, Hub binaries and a multi-arch Hub
+image on GHCR (macOS and iOS are switched off since 2026-12-22, when GitHub
+had no runners free for them). It then publishes a release
 `v<major>.<minor>.<run>`, a semantic version whose patch is the CI run
 number; bump major or minor in `apps/dearth_app/pubspec.yaml`
 ([workflow](https://github.com/robertzas/dearth/blob/main/.github/workflows/build.yml)).

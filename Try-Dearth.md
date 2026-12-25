@@ -16,7 +16,7 @@ sample household on that device alone. Download a build from the
 | 32-bit Android frames | `dearth-…-android-armeabi-v7a.apk` |
 | Linux | `dearth-…-linux-x64.tar.gz` (run `./dearth`) |
 | Windows | `dearth-…-windows-x64.zip` (run `dearth.exe`) |
-| macOS | `dearth-…-macos.zip` (unsigned: right-click → **Open** the first time) |
+| macOS | Not in releases since 2026-12-22. Older ones have `dearth-…-macos.zip` (unsigned: right-click → **Open** the first time) |
 | Web | `dearth-…-web.zip`. Serve the folder with any static server, e.g. `python3 -m http.server`, and open `/?demo=1`. |
 
 ## Just the Toybox (a kid's tablet, offline)
